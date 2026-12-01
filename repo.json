@@ -1,0 +1,28 @@
+{
+  "repo": "MoreFine-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "MoreFine Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MoreFine Desktop (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "morefine"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/摩方MoreFine/S500+",
+      "slug": "morefine-s500-plus-efi",
+      "title_en": "MoreFine S500+",
+      "folder": "MoreFine-S500",
+      "version": "1.0.8"
+    }
+  ]
+}
