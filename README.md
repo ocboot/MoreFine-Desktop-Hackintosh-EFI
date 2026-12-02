@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **MoreFine S500+** — [EFI Download](https://github.com/ocboot/MoreFine-Desktop-Hackintosh-EFI/releases/download/latest/MoreFine-S500-EFI.7z) · [Details](https://ocboot.com/morefine-s500-plus-efi/)
+- **MoreFine S500+** — [EFI Download](https://github.com/ocboot/MoreFine-Desktop-Hackintosh-EFI/releases/download/latest/MoreFine-S500-EFI.7z) · [Details](https://ocboot.com/morefine-s500-plus-hackintosh-efi/)
 
 ## Installation Guide
 
